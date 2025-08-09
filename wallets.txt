@@ -1,0 +1,170 @@
+# ============================================================================
+# NFT MINT TOOLS BOT - MULTI-WALLET CONFIGURATION
+# ============================================================================
+#
+# ⚠️  CRITICAL SECURITY WARNING ⚠️
+# This file contains PRIVATE KEYS - the most sensitive cryptocurrency data!
+# 
+# SECURITY RULES:
+# ❌ NEVER share this file with anyone
+# ❌ NEVER upload to cloud storage, GitHub, or any online service
+# ❌ NEVER send via email, chat, or any communication platform
+# ❌ NEVER store on shared computers or unsecured devices
+# ✅ Keep multiple encrypted backups in secure locations
+# ✅ Use wallets with minimal funds for testing
+# ✅ Test on testnet before mainnet operations
+# ✅ Verify all private keys are correct before use
+#
+# ============================================================================
+
+# ============================================================================
+# FILE FORMAT INSTRUCTIONS
+# ============================================================================
+# 
+# Basic Format: private_key:wallet_label
+# Alternative: private_key (without label)
+#
+# Rules:
+# - One wallet per line
+# - Private keys must be 64 characters (without 0x) or 66 characters (with 0x)
+# - Labels are optional but recommended for organization
+# - Lines starting with # are comments (ignored)
+# - Empty lines are ignored
+# - Maximum recommended: 100 wallets for optimal performance
+#
+# Examples:
+# 1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef:My Main Wallet
+# abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890:Backup Wallet
+# 9876543210fedcba9876543210fedcba9876543210fedcba9876543210fedcba
+#
+# ============================================================================
+
+# ============================================================================
+# EXAMPLE WALLETS (REPLACE ALL WITH YOUR ACTUAL PRIVATE KEYS!)
+# ============================================================================
+# 
+# ⚠️  WARNING: These are DUMMY private keys for demonstration only!
+# ⚠️  DO NOT use these keys - they are not real and not secure!
+# ⚠️  Replace ALL examples below with your actual private keys!
+#
+# ============================================================================
+
+# === PRIMARY WALLETS ===
+# Main wallets for primary minting operations
+1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef:Primary Wallet
+abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890:Main Backup
+
+# === SECONDARY WALLETS ===
+# Additional wallets for bulk operations
+fedcba0987654321fedcba0987654321fedcba0987654321fedcba0987654321:Secondary 1
+0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef:Secondary 2
+56789abcdef01234567890abcdef01234567890abcdef01234567890abcdef01:Secondary 3
+
+# === BACKUP WALLETS ===
+# Emergency/backup wallets
+8888888888888888888888888888888888888888888888888888888888888888:Backup 1
+9999999999999999999999999999999999999999999999999999999999999999:Backup 2
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:Backup 3
+
+# === BULK OPERATION WALLETS ===
+# Wallets for large-scale minting (without individual labels)
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+
+# === VIP/WHITELIST WALLETS ===
+# Special wallets for VIP or whitelist minting
+1111111111111111111111111111111111111111111111111111111111111111:VIP Wallet 1
+2222222222222222222222222222222222222222222222222222222222222222:VIP Wallet 2
+3333333333333333333333333333333333333333333333333333333333333333:VIP Wallet 3
+
+# === TESTING WALLETS ===
+# Wallets specifically for testing (use on testnet only)
+4444444444444444444444444444444444444444444444444444444444444444:Test Wallet 1
+5555555555555555555555555555555555555555555555555555555555555555:Test Wallet 2
+6666666666666666666666666666666666666666666666666666666666666666:Test Wallet 3
+
+# === ADDITIONAL EXAMPLES ===
+# More example formats and organization methods
+
+# Wallets with descriptive labels
+7777777777777777777777777777777777777777777777777777777777777777:High Priority Mint
+8888888888888888888888888888888888888888888888888888888888888888:Medium Priority Mint
+9999999999999999999999999999999999999999999999999999999999999999:Low Priority Mint
+
+# Wallets organized by purpose
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:Public Sale
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb:Presale Round 1
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:Presale Round 2
+
+# Wallets with 0x prefix (also supported)
+0xdddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd:With 0x Prefix
+0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee:Another 0x Example
+
+# ============================================================================
+# SECURITY CHECKLIST BEFORE USE
+# ============================================================================
+#
+# ✅ Replaced ALL dummy private keys with real ones
+# ✅ Verified all private keys are 64/66 characters long
+# ✅ Tested private keys are valid and own the expected addresses
+# ✅ Backed up this file in multiple secure locations
+# ✅ Set appropriate file permissions (chmod 600 on Linux/Mac)
+# ✅ Confirmed wallets have sufficient funds for minting + gas
+# ✅ Tested configuration on testnet first
+# ✅ Reviewed and understand all minting parameters
+# ✅ Confirmed ownership of target smart contract
+# ✅ Ready to proceed with minting operation
+#
+# ============================================================================
+
+# ============================================================================
+# PERFORMANCE RECOMMENDATIONS
+# ============================================================================
+#
+# For optimal performance:
+# • Maximum 100 wallets per file (split larger batches)
+# • Use concurrency level 2-5 depending on network
+# • Add delays between transactions (1-3 seconds)
+# • Monitor gas prices during operation
+# • Have backup RPC endpoints ready
+# • Keep wallets funded but not over-funded
+# • Test with small batches first
+#
+# Network-specific recommendations:
+# • Ethereum: Concurrency 2-3, Delay 2-3 seconds
+# • Polygon: Concurrency 3-5, Delay 1-2 seconds  
+# • BSC: Concurrency 3-4, Delay 1-2 seconds
+# • Testnet: Higher concurrency OK for testing
+#
+# ============================================================================
+
+# ============================================================================
+# TROUBLESHOOTING TIPS
+# ============================================================================
+#
+# If you encounter issues:
+#
+# 1. "Invalid private key" error:
+#    - Check key length (should be 64 or 66 characters)
+#    - Remove any spaces or special characters
+#    - Ensure proper format (with or without 0x)
+#
+# 2. "Insufficient funds" error:
+#    - Check wallet balances
+#    - Account for gas fees + mint price
+#    - Ensure enough native token (ETH, MATIC, BNB)
+#
+# 3. "Transaction failed" error:
+#    - Verify contract address and function signature
+#    - Check if minting is currently available
+#    - Increase gas limit if needed
+#
+# 4. Performance issues:
+#    - Reduce concurrency level
+#    - Increase delays between transactions
+#    - Check RPC endpoint rate limits
+#
+# ============================================================================
